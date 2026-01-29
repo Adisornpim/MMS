@@ -3,7 +3,8 @@
 <TITLE>400 Bad Request</TITLE>
 </HEAD><BODY>
 <H1>Bad Request</H1>
-There was an error in your request.
+There was an error in your request. 
+ทดสอบ test system
 <HR>
 <I><!--#echo var="HTTP_HOST" --></I>
 </BODY></HTML>
